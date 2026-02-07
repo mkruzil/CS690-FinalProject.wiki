@@ -19,15 +19,25 @@ We need to create software that enables users to track skills and learning progr
 * UC1: Manage Skills
     * [FR1: Manage Skills](https://github.com/mkruzil/CS690-FinalProject/issues/1)
     * [NFR1: Usability](https://github.com/mkruzil/CS690-FinalProject/issues/7)
-* UC2: Manage Goals
-    * [FR2: Manage Goals](https://github.com/mkruzil/CS690-FinalProject/issues/2)
-    * [NFR3: Reliability](https://github.com/mkruzil/CS690-FinalProject/issues/9)
-* UC3: Manage Activities
-    * [FR3: Manage Activities](https://github.com/mkruzil/CS690-FinalProject/issues/4)
     * [NFR2: Performance](https://github.com/mkruzil/CS690-FinalProject/issues/8)
     * [NFR3: Reliability](https://github.com/mkruzil/CS690-FinalProject/issues/9)
+    * [NFR4: Security](https://github.com/mkruzil/CS690-FinalProject/issues/10)
+* UC2: Manage Goals
+    * [FR2: Manage Goals](https://github.com/mkruzil/CS690-FinalProject/issues/2)
+    * [NFR1: Usability](https://github.com/mkruzil/CS690-FinalProject/issues/7)
+    * [NFR2: Performance](https://github.com/mkruzil/CS690-FinalProject/issues/8)
+    * [NFR3: Reliability](https://github.com/mkruzil/CS690-FinalProject/issues/9)
+    * [NFR4: Security](https://github.com/mkruzil/CS690-FinalProject/issues/10)
+* UC3: Manage Activities
+    * [FR3: Manage Activities](https://github.com/mkruzil/CS690-FinalProject/issues/4)
+    * [NFR1: Usability](https://github.com/mkruzil/CS690-FinalProject/issues/7)
+    * [NFR2: Performance](https://github.com/mkruzil/CS690-FinalProject/issues/8)
+    * [NFR3: Reliability](https://github.com/mkruzil/CS690-FinalProject/issues/9)
+    * [NFR4: Security](https://github.com/mkruzil/CS690-FinalProject/issues/10)
 * UC4: View Progress
     * [FR4: Calculate Progress](https://github.com/mkruzil/CS690-FinalProject/issues/5)
     * [FR5: Display Progress](https://github.com/mkruzil/CS690-FinalProject/issues/6)
+    * [NFR1: Usability](https://github.com/mkruzil/CS690-FinalProject/issues/7)
     * [NFR2: Performance](https://github.com/mkruzil/CS690-FinalProject/issues/8)
+    * [NFR3: Reliability](https://github.com/mkruzil/CS690-FinalProject/issues/9)
     * [NFR4: Security](https://github.com/mkruzil/CS690-FinalProject/issues/10)
