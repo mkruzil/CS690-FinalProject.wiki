@@ -16,5 +16,5 @@
 We need to create software that enables users to track skills and learning progress so they can manage the learning details effectively and achieve their goals.
 
 ## Use Cases
-* UC1: Add Skill
-    * [FR1: Software shall allow users to create, edit, and delete skills.](https://github.com/mkruzil/CS690-FinalProject/issues/1)
+* UC1: Manage Skills
+    * [FR1: Software shall allow users to create, update, and delete skills.](https://github.com/mkruzil/CS690-FinalProject/issues/1)
