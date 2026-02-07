@@ -17,10 +17,4 @@ We need to create software that enables users to track skills and learning progr
 
 ## Use Cases
 * UC1: Manage Skills
-    * [FR1: Software shall allow users to add, update, and delete skills](https://github.com/mkruzil/CS690-FinalProject/issues/1)
-* UC2: Manage Goals
-    * [FR1: Software shall allow users to add, update and delete goals](https://github.com/mkruzil/CS690-FinalProject/issues/2)
-* UC3: Manage Activities
-    * [FR1: Software shall allow users to add, update and delete activities](https://github.com/mkruzil/CS690-FinalProject/issues/3)
-* UC4: View Progress
-    * [FR1: Software shall allow users to view progress](https://github.com/mkruzil/CS690-FinalProject/issues/4)
+    * [FR1: Manage Skills](https://github.com/mkruzil/CS690-FinalProject/issues/1)
