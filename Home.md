@@ -18,3 +18,15 @@ We need to create software that enables users to track skills and learning progr
 ## Use Cases
 * UC1: Manage Skills
     * [FR1: Manage Skills](https://github.com/mkruzil/CS690-FinalProject/issues/1)
+    * [NFR1: Usability](https://github.com/mkruzil/CS690-FinalProject/issues/7)
+* UC2: Manage Goals
+    * [FR2: Manage Goals](https://github.com/mkruzil/CS690-FinalProject/issues/2)
+    * [FR3: Map Goal to Skill](https://github.com/mkruzil/CS690-FinalProject/issues/3)
+    * [NFR2: Reliability](https://github.com/mkruzil/CS690-FinalProject/issues/9)
+* UC3: Manage Activities
+    * [FR4: Manage Activities](https://github.com/mkruzil/CS690-FinalProject/issues/4)
+    * [NFR2: Performance](https://github.com/mkruzil/CS690-FinalProject/issues/8)
+* UC4: View Progress
+    * [FR5: Calculate Progress](https://github.com/mkruzil/CS690-FinalProject/issues/5)
+    * [FR6: Display Progress](https://github.com/mkruzil/CS690-FinalProject/issues/6)
+    * [NFR4: Security](https://github.com/mkruzil/CS690-FinalProject/issues/10)
