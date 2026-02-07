@@ -1,0 +1,20 @@
+# Welcome to the CS690-FinalProject wiki!
+
+## Scenario: A Day in the Life of Mia
+
+**Morning**: Mia sits at her desk, staring at the list of skills she wants to develop this year: coding, photography, and cooking. “Where should I even start?” she wonders, feeling overwhelmed by the sheer number of things she wants to learn.
+
+**Late Morning**: While on a break, Mia talks to her friend Leo, who shares his approach to skill-building. “I track my learning progress,” he says. “I set goals for each skill, like taking one photography lesson a week, and log what I achieve.” Mia nods, thinking that sounds useful but worries about how to manage all the details.
+
+**Lunch**: During lunch, Mia watches a tutorial on JavaScript. She takes notes in a notebook, but by the end of the video, she realizes she hasn’t practiced the examples. “I need a way to keep track of what I’ve learned and what I still need to do,” she mutters.
+
+**Afternoon**: Later in the day, Mia remembers a cooking technique she learned last month but can’t recall the recipe she applied it to. “If I had a system to log my progress, I wouldn’t lose track of these details,” she thinks.
+
+**Evening**: At the end of the day, Mia reflects on the skills she practiced. Between scribbled notes and random bookmarked tutorials, she feels like she’s making progress but has no clear way to measure it. “If I could log what I’ve done and set milestones, I’d feel more accomplished,” she resolves.
+
+## Business Requirement
+We need to create software that enables users to track skills and learning progress so they can manage the learning details effectively and achieve their goals.
+
+## Use Cases
+* UC1: Add Skill
+    * [FR1: Software shall allow users to create, edit, and delete skills.](https://github.com/mkruzil/CS690-FinalProject/issues/1)
