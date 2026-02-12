@@ -62,3 +62,13 @@ We need to create software that enables users to track skills and learning progr
 
 ## Prototype
 <img width="1000" height="178" alt="prototype" src="https://github.com/user-attachments/assets/0ec3a500-94e4-4ebb-9937-e13f42010a9d" />
+
+## Prioritization Explanation ##
+
+All use cases and requirements are designated as a high priority because they define the core functionality of the system.
+
+The use cases (Manage Skills, Manage Goals, Manage Activities, View Progress, and View Skills) represent the entire workflow that is required for tracking skills. If we remove any of these, it would prevent the system from fulfilling its intended purpose.
+
+All functional requirements are designated as high priority because they implement critical features such as managing user data and providing progress details.
+
+All non-functional requirements are also designated as high priority because usability, performance, reliability, and security are necessary requirements for user satisfaction and data integrity.
