@@ -59,3 +59,6 @@ We need to create software that enables users to track skills and learning progr
 
 * The UI will be console-based.
 * You have to use dotnet latest version (10 currently)
+
+## Prototype
+<img width="1817" height="323" alt="prototype_1x" src="https://github.com/user-attachments/assets/9b1b418e-8a45-4729-bba0-b34ae9b6a596" />
