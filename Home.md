@@ -54,3 +54,8 @@ We need to create software that enables users to track skills and learning progr
     * [NFR2: Performance](https://github.com/mkruzil/CS690-FinalProject/issues/8)
     * [NFR3: Reliability](https://github.com/mkruzil/CS690-FinalProject/issues/9)
     * [NFR4: Security](https://github.com/mkruzil/CS690-FinalProject/issues/10)
+
+## Constraints
+
+* The UI will be console-based.
+* You have to use dotnet latest version (10 currently)
