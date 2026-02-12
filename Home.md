@@ -41,3 +41,9 @@ We need to create software that enables users to track skills and learning progr
     * [NFR2: Performance](https://github.com/mkruzil/CS690-FinalProject/issues/8)
     * [NFR3: Reliability](https://github.com/mkruzil/CS690-FinalProject/issues/9)
     * [NFR4: Security](https://github.com/mkruzil/CS690-FinalProject/issues/10)
+* UC5: View Skills
+    * [FR6: View Skills](https://github.com/mkruzil/CS690-FinalProject/issues/11)
+    * [NFR1: Usability](https://github.com/mkruzil/CS690-FinalProject/issues/7)
+    * [NFR2: Performance](https://github.com/mkruzil/CS690-FinalProject/issues/8)
+    * [NFR3: Reliability](https://github.com/mkruzil/CS690-FinalProject/issues/9)
+    * [NFR4: Security](https://github.com/mkruzil/CS690-FinalProject/issues/10)
