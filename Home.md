@@ -93,3 +93,34 @@ All non-functional requirements are also designated as high priority because usa
 ### UC5: View Skills
 <img width="748" height="120" alt="uc5" src="https://github.com/user-attachments/assets/b8f0b866-16a5-458e-85cd-901ce83270a7" />
 
+## User Interface Design ##
+
+### Overview
+
+The user interface is designed to be simple. The layout allows users to efficiently manage their skills, goals, and activities and view their progress.
+
+### Navigation
+
+                Dashboard
+                 /      \
+                /        \
+       Manage Skills    View Progress
+              |
+              ↓
+        Goals (for Skill)
+              |
+              ↓
+      Activities (for Goal)
+
+The navigation starts at the Dashboard. Users can access skills or directly view their progress. From Manage Skills, users navigate to the goals associated with a specific skill, and from goals they can select activities associated with a goal.
+
+### Screen Components
+
+Each screen follows a consistent layout:
+
+1. A header
+1. A primary action button (e.g., Add Skill, Add Goal, Add Activity)
+1. A list displaying items
+1. Edit and Delete buttons
+
+The View Progress screen shows the goal status in a list format, displaying the skill, goal, and status (Not Started, In Progress, Completed).
