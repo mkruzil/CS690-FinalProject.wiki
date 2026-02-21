@@ -76,3 +76,20 @@ All non-functional requirements are also designated as high priority because usa
 ## Domain Model ##
 <img width="963" height="154" alt="Domain Model" src="https://github.com/user-attachments/assets/6d03d435-bf7f-446b-840a-87239d39cc28" />
 
+## Activity Diagram ##
+
+### UC1: Manage Skills
+<img width="1064" height="315" alt="uc1" src="https://github.com/user-attachments/assets/515d0041-3790-444f-937c-226fa55df039" />
+
+### UC2: Manage Goals
+<img width="1104" height="324" alt="uc2" src="https://github.com/user-attachments/assets/3314f9d5-20c6-49ee-84f5-09f1e4c45360" />
+
+### UC3: Manage Activities
+<img width="1309" height="318" alt="uc3" src="https://github.com/user-attachments/assets/e7624751-89bd-41e3-99ab-3b661ba55c6b" />
+
+### UC4: View Progress
+<img width="749" height="130" alt="uc4" src="https://github.com/user-attachments/assets/ddbfdfd2-0be5-488f-9a60-a1cba3afaa44" />
+
+### UC5: View Skills
+<img width="748" height="120" alt="uc5" src="https://github.com/user-attachments/assets/b8f0b866-16a5-458e-85cd-901ce83270a7" />
+
