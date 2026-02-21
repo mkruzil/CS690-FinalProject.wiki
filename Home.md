@@ -72,3 +72,7 @@ The use cases (Manage Skills, Manage Goals, Manage Activities, View Progress, an
 All functional requirements are designated as high priority because they implement critical features such as managing user data and providing progress details.
 
 All non-functional requirements are also designated as high priority because usability, performance, reliability, and security are necessary requirements for user satisfaction and data integrity.
+
+## Domain Model ##
+<img width="963" height="154" alt="Domain Model" src="https://github.com/user-attachments/assets/6d03d435-bf7f-446b-840a-87239d39cc28" />
+
