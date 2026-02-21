@@ -124,3 +124,7 @@ Each screen follows a consistent layout:
 1. Edit and Delete buttons
 
 The View Progress screen shows the goal status in a list format, displaying the skill, goal, and status (Not Started, In Progress, Completed).
+
+## Architecture Diagram ##
+
+<img width="422" height="606" alt="Architecture Diagram" src="https://github.com/user-attachments/assets/31968f42-8797-4df4-adbb-29a48c88dc71" />
