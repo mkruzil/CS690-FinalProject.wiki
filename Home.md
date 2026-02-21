@@ -74,7 +74,7 @@ All functional requirements are designated as high priority because they impleme
 All non-functional requirements are also designated as high priority because usability, performance, reliability, and security are necessary requirements for user satisfaction and data integrity.
 
 ## Domain Model ##
-<img width="963" height="154" alt="Domain Model" src="https://github.com/user-attachments/assets/6d03d435-bf7f-446b-840a-87239d39cc28" />
+<img width="984" height="223" alt="Domain Model_V2" src="https://github.com/user-attachments/assets/63d9802d-7c8c-4af3-909c-4cd714d36c1d" />
 
 ## Activity Diagram ##
 
