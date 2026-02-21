@@ -85,7 +85,7 @@ All non-functional requirements are also designated as high priority because usa
 <img width="1104" height="324" alt="uc2" src="https://github.com/user-attachments/assets/3314f9d5-20c6-49ee-84f5-09f1e4c45360" />
 
 ### UC3: Manage Activities
-<img width="1309" height="318" alt="uc3" src="https://github.com/user-attachments/assets/e7624751-89bd-41e3-99ab-3b661ba55c6b" />
+<img width="1500" height="364" alt="uc3" src="https://github.com/user-attachments/assets/e7624751-89bd-41e3-99ab-3b661ba55c6b" />
 
 ### UC4: View Progress
 <img width="749" height="130" alt="uc4" src="https://github.com/user-attachments/assets/ddbfdfd2-0be5-488f-9a60-a1cba3afaa44" />
