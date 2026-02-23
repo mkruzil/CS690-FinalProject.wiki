@@ -140,3 +140,5 @@ The following table links each use case activity diagram to its corresponding us
 ## Architecture Diagram ##
 <img width="833" height="481" alt="Architecture Diagram" src="https://github.com/user-attachments/assets/aa2259ce-ba6a-4415-a8db-b35399250b0f" />
 
+### Implementation Notes ###
+The system will use text files for persistent storage of skills, goals, and activities.
