@@ -125,6 +125,18 @@ Each screen follows a consistent layout:
 
 The View Progress screen shows the goal status in a list format, displaying the skill, goal, and status (Not Started, In Progress, Completed).
 
+### Activity Diagram to UI Mapping
+
+The following table links each use case activity diagram to its corresponding user interface screen. This improves traceability and clarifies how behavioral workflows relate to visual components.
+
+| Use Case               | Activity Diagram                   | Corresponding UI Screen             |
+| ---------------------- | ---------------------------------- | ----------------------------------- |
+| UC1: Manage Skills     | Manage Skills Activity Diagram     | Manage Skills Page                  |
+| UC2: Manage Goals      | Manage Goals Activity Diagram      | Goals Page (for selected skill)     |
+| UC3: Manage Activities | Manage Activities Activity Diagram | Activities Page (for selected goal) |
+| UC4: View Progress     | View Progress Activity Diagram     | View Progress Page                  |
+| UC5: View Skills       | View Skills Activity Diagram       | View Skills Page                    |
+
 ## Architecture Diagram ##
 
 <img width="422" height="606" alt="Architecture Diagram" src="https://github.com/user-attachments/assets/31968f42-8797-4df4-adbb-29a48c88dc71" />
