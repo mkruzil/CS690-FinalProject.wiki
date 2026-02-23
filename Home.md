@@ -138,5 +138,5 @@ The following table links each use case activity diagram to its corresponding us
 | UC5: View Skills       | View Skills Activity Diagram       | View Skills Page                    |
 
 ## Architecture Diagram ##
+<img width="833" height="481" alt="Architecture Diagram" src="https://github.com/user-attachments/assets/aa2259ce-ba6a-4415-a8db-b35399250b0f" />
 
-<img width="422" height="606" alt="Architecture Diagram" src="https://github.com/user-attachments/assets/31968f42-8797-4df4-adbb-29a48c88dc71" />
