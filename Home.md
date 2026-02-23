@@ -79,13 +79,13 @@ All non-functional requirements are also designated as high priority because usa
 ## Activity Diagram ##
 
 ### UC1: Manage Skills
-<img width="1064" height="315" alt="uc1" src="https://github.com/user-attachments/assets/515d0041-3790-444f-937c-226fa55df039" />
+<img width="1073" height="318" alt="uc1" src="https://github.com/user-attachments/assets/dc810ecc-db02-4424-860d-c22c3cf55ff3" />
 
 ### UC2: Manage Goals
-<img width="1104" height="324" alt="uc2" src="https://github.com/user-attachments/assets/3314f9d5-20c6-49ee-84f5-09f1e4c45360" />
+<img width="1097" height="342" alt="uc2" src="https://github.com/user-attachments/assets/8f72828d-9876-43e6-9675-050600bba47b" />
 
 ### UC3: Manage Activities
-<img width="1309" height="318" alt="uc3" src="https://github.com/user-attachments/assets/e7624751-89bd-41e3-99ab-3b661ba55c6b" />
+<img width="1265" height="334" alt="uc3" src="https://github.com/user-attachments/assets/ee3cca95-2908-42ef-9ad6-40906cbe0c12" />
 
 ### UC4: View Progress
 <img width="749" height="130" alt="uc4" src="https://github.com/user-attachments/assets/ddbfdfd2-0be5-488f-9a60-a1cba3afaa44" />
