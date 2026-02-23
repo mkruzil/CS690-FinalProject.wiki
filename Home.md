@@ -76,6 +76,8 @@ All non-functional requirements are also designated as high priority because usa
 ## Domain Model ##
 <img width="1266" height="357" alt="Domain Model_V2" src="https://github.com/user-attachments/assets/15fb0ee4-c9e7-4330-8bee-402537fba10e" />
 
+**Activity Definition:** In this system, an activity represents a log entry of work performed toward a goal (e.g., “Practice recipe”, “Watch tutorial”). Activities may be recorded multiple times over the life of a goal. For this reason, activities do not require a completion status; progress is tracked at the goal level using the goal’s ProgressStatus (Not Started, In Progress, Completed).
+
 ## Activity Diagram ##
 
 ### UC1: Manage Skills
