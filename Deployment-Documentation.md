@@ -32,7 +32,7 @@ To build and publish a release for distribution:
 
 ---
 
-## Downloading a Release
+## Downloading and Running a Release
 
 1. Download the latest release from [GitHub Releases](https://github.com/mkruzil/CS690-FinalProject/releases).
 2. Extract the zip file (e.g., `SkillTracker-v1.0.zip`).
