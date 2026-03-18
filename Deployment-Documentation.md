@@ -32,6 +32,19 @@ To build and publish a release for distribution:
 
 ---
 
+## Downloading a Release
+
+1. Download the latest release from [GitHub Releases](https://github.com/mkruzil/CS690-FinalProject/releases).
+2. Extract the zip file (e.g., `SkillTracker-v1.0.zip`).
+3. Open a terminal window and navigate to the extracted `publish` folder.
+4. Run the application:
+
+```bash
+dotnet SkillTracker.dll
+```
+
+---
+
 ## Troubleshooting
 
 | Issue | Solution |
