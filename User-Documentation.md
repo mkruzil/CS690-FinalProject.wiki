@@ -4,7 +4,7 @@ The Skill Tracker application allows users to track their progress learning new 
 
 ---
 
-# Starting the Application
+## Starting the Application
 
 1. Open a terminal window.
 2. Navigate to the application directory.
@@ -23,7 +23,7 @@ The main menu will appear.
 
 ---
 
-# Main Menu
+## Main Menu
 
 ```
 === Skill Tracker ===
@@ -40,17 +40,15 @@ If you enter an invalid option (for example, 6 or text), the system will display
 
 ---
 
-# Add a Skill
+## Add a Skill
 
 This feature allows users to add a new skill.
 
-## Steps
+### Steps
 
-1. Select 1
-2. Enter the name of the skill. Example: Cooking
+1. Enter `1`
+2. Enter the name of the skill. Example: `Cooking`
 3. The system will confirm the skill was added.
-
-Example:
 
 ```
 Skill added successfully.
@@ -68,21 +66,17 @@ This feature allows users to create a goal associated with a specific skill.
 
 ### Steps
 
-1. Select 2
+1. Enter `2`
 2. A list of available skills will appear.
-
-Example:
 
 ```
 Available Skills:
 1. Cooking
 ```
 
-3. Enter the Skill ID. For example: 1
-4. Enter the goal title. For example: "Learn to cook pasta"
+3. Enter the Skill ID. For example: `1`
+4. Enter the goal title. For example: `Learn to cook pasta`
 5. The system will confirm the goal was added.
-
-Example:
 
 ```
 Goal added successfully.
@@ -100,10 +94,8 @@ Activities are actions toward completing a goal.
 
 ### Steps
 
-1. Select 3
+1. Enter `3`
 2. Choose a skill from the list.
-
-Example:
 
 ```
 Available Skills:
@@ -113,18 +105,14 @@ Available Skills:
 3. Enter the Skill ID.
 4. The system will show goals associated with that skill.
 
-Example:
-
 ```
 Available Goals:
 1. Learn to cook pasta (NotStarted)
 ```
 
 5. Enter the Goal ID.
-6. Enter the activity title. For example: "Watched pasta tutorial"
+6. Enter the activity title. For example: `Watched pasta tutorial`
 7. The system will confirm the activity was added.
-
-Example:
 
 ```
 Activity added successfully.
@@ -142,10 +130,8 @@ This feature displays all skills, goals, and activities. Each goal shows a statu
 
 ### Steps
 
-1. Select 4
+1. Enter `4`
 2. The system will display the list of entered skills.
-
-Example:
 
 ```
 Skill: Cooking (ID: 1)
@@ -159,7 +145,7 @@ Skill: Cooking (ID: 1)
 
 ---
 
-# Data Storage and Backup
+## Data Storage and Backup
 
 Your data is stored in three JSON files in the `data` folder in the same directory as the application:
 
@@ -171,11 +157,10 @@ To back up your data, copy this folder to a safe location. To restore, place the
 
 ---
 
-# Exiting the Application
+## Exiting the Application
 
 To exit the program:
 
-1. Select 5
+1. Enter `5`
 
 The application will exit.
-
