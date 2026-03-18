@@ -75,13 +75,19 @@ The application uses:
 
 ## Known Limitations
 
-- Goal status is always set to `NotStarted` when creating a goal and cannot be changed in the UI
+- Goal status is set to `NotStarted` when creating a goal; it changes to `InProgress` when you add an activity, but there is no way to mark a goal as `Completed` in the UI
 - No delete or edit functionality for skills, goals, or activities
-- Data is stored in the project directory; moving the app may require copying the JSON files
+- Data is stored in the `data` directory; moving the app may require copying the JSON files
 
 ---
 
 ## Development Workflow
+
+Clone the repository:
+
+```bash
+git clone https://github.com/mkruzil/CS690-FinalProject.git
+```
 
 Navigate to the application directory:
 
