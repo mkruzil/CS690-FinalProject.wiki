@@ -6,20 +6,18 @@ The Skill Tracker application allows users to track their progress learning new 
 
 ## Starting the Application
 
-1. Open a terminal window.
-2. Navigate to the application directory.
+1. Download the latest release from [GitHub Releases](https://github.com/mkruzil/CS690-FinalProject/releases).
+2. Extract the zip file (e.g., `SkillTracker-v1.0.zip`).
+3. Open a terminal window and navigate to the extracted `publish` folder.
+4. Run the application:
 
 ```bash
-cd CS690-FinalProject/SkillTracker
-```
-
-3. Run the application:
-
-```bash
-dotnet run
+dotnet SkillTracker.dll
 ```
 
 The main menu will appear.
+
+**Note:** You need .NET 8 installed. If you see "dotnet: command not found", install it from [https://dotnet.microsoft.com/download](https://dotnet.microsoft.com/download).
 
 ---
 
@@ -126,7 +124,7 @@ Activity added successfully.
 
 ## View Skills
 
-This feature displays all skills, goals, and activities. Each goal shows a status: **NotStarted**, **InProgress**, or **Completed**. (Note: Status is set when the goal is created and cannot be changed in the current version.)
+This feature displays all skills, goals, and activities. Each goal shows a status: **NotStarted**, **InProgress**, or **Completed**. (Note: Status changes to InProgress when you add an activity to a goal.)
 
 ### Steps
 
@@ -147,13 +145,13 @@ Skill: Cooking (ID: 1)
 
 ## Data Storage and Backup
 
-Your data is stored in three JSON files in the `data` folder in the same directory as the application:
+Your data is stored in three JSON files in a `data` folder in the same directory where you run the application:
 
-- `skills.json`
-- `goals.json`
-- `activities.json`
+- `data/skills.json`
+- `data/goals.json`
+- `data/activities.json`
 
-To back up your data, copy this folder to a safe location. To restore, place the `data ` folder back in the application directory before running the app.
+To back up your data, copy the `data` folder to a safe location. To restore, place the `data` folder back in the same directory as the application before running the app.
 
 ---
 
