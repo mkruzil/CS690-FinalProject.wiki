@@ -131,8 +131,9 @@ Updates an existing goal’s **title** or **status** (one per visit). To change 
 1. Enter `5`.
 2. Enter the **goal ID** to update.
 3. Choose **1** (change title) or **2** (change status).
-4. If **1:** enter the **new goal title**. If **2:** enter **1** / **2** / **3** for **NotStarted** / **InProgress** / **Completed**.
-5. You see **Goal updated successfully.**
+   * If **1:** enter the **new goal title**. 
+   * If **2:** enter: **1** for **NotStarted**, **2** for **InProgress**, **3** for **Completed**
+4. You see **Goal updated successfully.**
 
 **Errors:** If you enter an invalid option, the system will display "Invalid option." Press Enter to return to the menu.
 
