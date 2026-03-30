@@ -1,5 +1,3 @@
-# Development Documentation
-
 ## Overview
 
 Skill Tracker is a C# **console** application targeting **.NET 8**. Users manage skills, goals, and activities; data persists as **JSON** files between runs.
