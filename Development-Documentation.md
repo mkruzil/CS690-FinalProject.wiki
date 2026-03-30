@@ -1,6 +1,6 @@
 ## Overview
 
-Skill Tracker is a C# **console** application targeting **.NET 8**. Users manage skills, goals, and activities; data persists as **JSON** files between runs.
+The Skill Tracker application is a **C# console-based application built using .NET.** It allows users to manage skills, define goals for each skill, and record activities toward achieving their goals. Data is stored locally using JSON files to provide data storage between application executions.
 
 ---
 
@@ -8,20 +8,21 @@ Skill Tracker is a C# **console** application targeting **.NET 8**. Users manage
 
 - **Language:** C#
 - **Framework:** .NET 8
-- **IDE (typical):** Visual Studio Code
+- **IDE:** Visual Studio Code
 
 ---
 
 ## Architecture
 
-- **User interface:** Console menu (`ConsoleUI`)
-- **Application logic:** Menu handlers and validation in `ConsoleUI`; shared input/ID helpers in `Helpers`
-- **Persistence:** JSON files via `FileSaver`
-- **Models:** `Skill`, `Goal`, `Activity`, `ProgressStatus` in `Domain`
+- **User interface:** Console menu
+- **Application Logic:** Handles skill, goal, and activity operations
+- **Data Storage:** JSON text files
 
 ---
 
 ## Data Storage
+
+The application stores data in the following JSON files:
 
 ```
 data/skills.json
@@ -29,9 +30,7 @@ data/goals.json
 data/activities.json
 ```
 
-The **`FileSaver`** class loads and saves lists using `System.Text.Json`.
-
-End-user behavior (menus, goal status rules, data folder location) is documented in [User Documentation](User-Documentation.md).
+The `FileSaver` class manages reading and writing to these files.
 
 ---
 
@@ -40,7 +39,7 @@ End-user behavior (menus, goal status rules, data folder location) is documented
 ```
 CS690-FinalProject/
 ├── SkillTracker/
-│   ├── Program.cs           Entry point; starts ConsoleUI
+│   ├── Program.cs         Entry point; starts ConsoleUI
 │   ├── ConsoleUI.cs       Menus, prompts, validation, CRUD flows
 │   ├── Domain.cs          Skill, Goal, Activity, ProgressStatus
 │   ├── FileSaver.cs       JSON load/save
@@ -78,15 +77,13 @@ Test project additionally references:
 
 ## Unit Tests
 
-The **`SkillTracker.Tests`** project contains automated tests for **`FileSaver`**, **`Domain`** (JSON round-trip for `Skill`), and **`Helpers`** (`GetNextSkillId` on an empty list).
+The `SkillTracker.Tests` project contains automated tests.
 
 From the repository root:
 
 ```
 dotnet test SkillTracker.Tests/SkillTracker.Tests.csproj
 ```
-
-Each test file includes `using Xunit;` for `[Fact]` and `Assert`.
 
 ---
 
@@ -96,6 +93,11 @@ Clone the repository:
 
 ```
 git clone https://github.com/mkruzil/CS690-FinalProject.git
+```
+
+Navigate to the application directory:
+
+```
 cd CS690-FinalProject/SkillTracker
 ```
 
@@ -110,13 +112,3 @@ Build only:
 ```
 dotnet build
 ```
-
-### Optional: Docker
-
-If you use the .NET SDK in a container (example):
-
-```
-docker run --rm -it -v "$PWD":/src -w /src/SkillTracker mcr.microsoft.com/dotnet/sdk:8.0 dotnet run
-```
-
-Adjust paths to match your clone location.
