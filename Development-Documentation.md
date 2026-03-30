@@ -1,106 +1,64 @@
 ## Overview
 
-The Skill Tracker application is a **C# console-based application built using .NET**. It allows users to manage skills, define goals for each skill, and record activities toward achieving their goals. Data is stored locally using JSON files to provide data storage between application executions.
+Skill Tracker is a console .NET 8 application. This page describes how to publish a release and to download and run it.
 
 ---
 
-## Development Environment
+## Requirements (for building a release)
 
-The application was developed using:
+- **.NET 8 SDK**
 
-- **Language:** C#
-- **Framework:** .NET 8
-- **Development Tools:** Visual Studio Code
-
----
-
-
-## Architecture
-
-The application follows a simple structure:
-
-- **User Interface:** Console menu
-- **Application Logic:** Handles skill, goal, and activity operations
-- **Data Storage:** JSON text files
-
----
-
-## Data Storage
-
-The application stores data in the following JSON files:
+Check:
 
 ```
-data/skills.json
-data/goals.json
-data/activities.json
-```
-
-The `FileSaver` class manages reading and writing to these files.
-
----
-
-## Project Structure
-
-```
-SkillTracker/
-├── Program.cs       Entry point; creates ConsoleUI and calls Show()
-├── ConsoleUI.cs     Main menu and user interaction logic
-├── Domain.cs        Data models (Skill, Goal, Activity, ProgressStatus)
-├── FileSaver.cs     JSON read/write for skills, goals, and activities
-└── SkillTracker.csproj
+dotnet --version
 ```
 
 ---
 
-## Key Classes
+## Creating a release
 
-| Class | Responsibility |
-|-------|----------------|
-| `Program` | Application entry point; instantiates ConsoleUI and starts the menu loop |
-| `ConsoleUI` | Handles all user input/output, menu flow, and validation |
-| `FileSaver` | Loads and saves data to JSON files using generic methods |
-| `Skill` | Model for a skill (Id, Name) |
-| `Goal` | Model for a goal (Id, SkillId, Title, Status) |
-| `Activity` | Model for an activity (Id, GoalId, Title, Date) |
-
----
-
-## Dependencies
-
-The application uses:
-
-- **System.Text.Json** – Built-in .NET library for JSON serialization
-
----
-
-## Known Limitations
-
-- Goal status is set to `NotStarted` when creating a goal; it changes to `InProgress` when you add an activity, but there is no way to mark a goal as `Completed` in the UI
-- No delete or edit functionality for skills, goals, or activities
-- Data is stored in the `data` directory; moving the app may require copying the JSON files
+1. Clone or open the repo and go to the project folder:
+   ```
+   cd CS690-FinalProject/SkillTracker
+   ```
+2. Tag the release, for example:
+   ```
+   git tag v2.0.0
+   git push origin v2.0.0
+   ```
+3. Build:
+   ```
+   dotnet build -c Release
+   ```
+4. Publish a folder you can zip and ship:
+   ```
+   dotnet publish -c Release -o publish
+   ```
+5. Zip the output (example):
+   ```
+   zip -r SkillTracker-v2.0.0.zip publish/
+   ```
+6. Upload the zip to [GitHub Releases](https://github.com/mkruzil/CS690-FinalProject/releases) and describe what changed.
 
 ---
 
-## Development Workflow
+## Downloading and running a release
 
-Clone the repository:
+1. Download the latest zip from [GitHub Releases](https://github.com/mkruzil/CS690-FinalProject/releases).
+2. Extract it (for example `SkillTracker-v2.0.0.zip`).
+3. Open a terminal and `cd` into the extracted `publish` folder (the folder that contains `SkillTracker.dll`).
+4. Run:
+   ```
+   dotnet SkillTracker.dll
+   ```
 
-```bash
-git clone https://github.com/mkruzil/CS690-FinalProject.git
-```
+The Skill Tracker menu appears. Data is stored in a `data` folder in the same directory as the DLL.
 
-Navigate to the application directory:
+---
 
-```bash
-cd CS690-FinalProject/SkillTracker
-```
+## Troubleshooting
 
-Make code changes as needed.
-
-Run the application:
-
-```bash
-dotnet run
-```
-
-After running the program, the console menu will appear allowing users to interact with the system.
+| Issue | What to try |
+| --- | --- |
+| `dotnet: command not found` | Install .NET 8 from [https://dotnet.microsoft.com/download](https://dotnet.microsoft.com/download). |
