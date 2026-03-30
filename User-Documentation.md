@@ -1,23 +1,23 @@
 ## Overview
 
-The Skill Tracker application allows users to track their progress learning new skills. Users can define skills, set goals for each skill, and set activities toward achieving those goals.
+The Skill Tracker application allows users to track their progress learning new skills. Users can define skills, set goals for each skill, record activities toward those goals, update or delete that data, and view everything in one place.
 
 ---
 
 ## Starting the Application
 
 1. Download the latest release from [GitHub Releases](https://github.com/mkruzil/CS690-FinalProject/releases).
-2. Extract the zip file (e.g., `SkillTracker-v1.0.zip`).
+2. Extract the zip file (for example, `SkillTracker-v2.0.0.zip`).
 3. Open a terminal window and navigate to the extracted `publish` folder.
 4. Run the application:
 
-```bash
+```
 dotnet SkillTracker.dll
 ```
 
 The main menu will appear.
 
-**Note:** You need .NET 8 installed. If you see "dotnet: command not found", install it from [https://dotnet.microsoft.com/download](https://dotnet.microsoft.com/download).
+**Note:** You need .NET 8 installed. If you see `dotnet: command not found`, install it from [https://dotnet.microsoft.com/download](https://dotnet.microsoft.com/download).
 
 ---
 
@@ -25,11 +25,33 @@ The main menu will appear.
 
 ```
 === Skill Tracker ===
-1. Add Skill
-2. Add Goal
-3. Add Activity
-4. View Skills
-5. Exit
+
+[Manage Skills]
+
+   Add
+   1. Skill
+   2. Goal
+   3. Activity
+
+   Update
+   4. Skill
+   5. Goal
+   6. Activity
+
+   Delete
+   7. Skill
+   8. Goal
+   9. Activity
+
+[View Progress]
+
+   10. View Skills
+
+[Session]
+
+   11. Exit
+
+Select an option:
 ```
 
 Select an option by entering the number and pressing **Enter**.
@@ -40,125 +62,175 @@ If you enter an invalid option (for example, 6 or text), the system will display
 
 ## Add a Skill
 
-This feature allows users to add a new skill.
+Adds a new skill.
 
 ### Steps
 
-1. Enter `1`
-2. Enter the name of the skill. Example: `Cooking`
-3. The system will confirm the skill was added.
+1. Enter `1`.
+2. Enter the skill name (for example, `Cooking`).
+3. When the skill is added, you see **Skill added successfully.**
+4. Press **Enter** to return to the main menu.
 
-```
-Skill added successfully.
-```
-
-4. Press Enter to return to the main menu
-
-**Error messages:** If you leave the skill name empty or enter only spaces, the system will display "Skill name cannot be empty."
+**Errors:** If you enter an invalid option (for example, 6 or text), the system will display "Invalid option." Press Enter to return to the menu.
 
 ---
 
-## Add Goal
+## Add a Goal
 
-This feature allows users to create a goal associated with a specific skill.
+Creates a goal for a skill. New goals start with status **NotStarted**.
 
 ### Steps
 
-1. Enter `2`
-2. A list of available skills will appear.
+1. Enter `2`.
+2. Review **Available Skills** and enter the **Skill ID**.
+3. Enter the **goal title** (for example, `Learn to cook pasta`).
+4. When the goal is added, you see **Goal added successfully.**
+5. Press **Enter** to return to the main menu.
 
-```
-Available Skills:
-1. Cooking
-```
-
-3. Enter the Skill ID. For example: `1`
-4. Enter the goal title. For example: `Learn to cook pasta`
-5. The system will confirm the goal was added.
-
-```
-Goal added successfully.
-```
-
-6. Press Enter to return to the main menu
-
-**Error messages:** If you enter an invalid Skill ID or leave the goal title empty, the system will display "Invalid skill ID." or "Goal title cannot be empty."
+**Errors:** If you enter an invalid option (for example, 6 or text), the system will display "Invalid option." Press Enter to return to the menu.
 
 ---
 
-## Add Activity
+## Add an Activity
 
-Activities are actions toward completing a goal.
+Logs work toward a goal. If the goal was **NotStarted**, adding an activity sets it to **InProgress**.
 
 ### Steps
 
-1. Enter `3`
-2. Choose a skill from the list.
+1. Enter `3`.
+2. Enter the **Skill ID**, then pick a **Goal ID** from the list for that skill.
+3. Enter the **activity title** (for example, `Watched pasta tutorial`).
+4. When the activity is added, you see **Activity added successfully.**
+5. Press **Enter** to return to the main menu.
 
-```
-Available Skills:
-1. Cooking
-```
+**Errors:** If you enter an invalid option (for example, 6 or text), the system will display "Invalid option." Press Enter to return to the menu.
 
-3. Enter the Skill ID.
-4. The system will show goals associated with that skill.
+---
 
-```
-Available Goals:
-1. Learn to cook pasta (NotStarted)
-```
+## Update Skill
 
-5. Enter the Goal ID.
-6. Enter the activity title. For example: `Watched pasta tutorial`
-7. The system will confirm the activity was added.
+Changes the name of an existing skill.
 
-```
-Activity added successfully.
-```
+### Steps
 
-8. Press Enter to return to the main menu
+1. Enter `4`.
+2. Enter the **skill ID** to update.
+3. Enter the **new skill name**.
+4. You see **Skill updated successfully.**
 
-**Error messages:** If you enter an invalid Skill ID, invalid Goal ID, or leave the activity title empty, the system will display "Invalid skill ID.", "Invalid goal ID.", or "Activity title cannot be empty."
+**Errors:** If you enter an invalid option, the system will display "Invalid option." Press Enter to return to the menu.
+
+---
+
+## Update Goal
+
+Updates an existing goal’s **title** or **status** (one per visit). To change both, run **Update Goal** twice. **Add Activity** still moves **NotStarted** → **InProgress** when you log work.
+
+### Steps
+
+1. Enter `5`.
+2. Enter the **goal ID** to update.
+3. Choose **1** (change title) or **2** (change status).
+4. If **1:** enter the **new goal title**. If **2:** enter **1** / **2** / **3** for **NotStarted** / **InProgress** / **Completed**.
+5. You see **Goal updated successfully.**
+
+**Errors:** If you enter an invalid option, the system will display "Invalid option." Press Enter to return to the menu.
+
+---
+
+## Update Activity
+
+Changes the **title** of an existing activity (the date is not edited).
+
+### Steps
+
+1. Enter `6`.
+2. Enter the **activity ID** to update.
+3. Enter the **new activity title**.
+4. You see **Activity updated successfully.**
+
+**Errors:** Invalid activity ID, activity not found, or empty title.
+
+---
+
+## Delete Skill
+
+Removes a skill and **all** of its goals and activities.
+
+### Steps
+
+1. Enter `7`.
+2. Enter the **skill ID** to delete.
+3. You see **Skill deleted.**
+
+**Errors:** Invalid skill ID or skill not found.
+
+---
+
+## Delete Goal
+
+Removes a goal and **all** activities recorded for that goal.
+
+### Steps
+
+1. Enter `8`.
+2. Enter the **goal ID** to delete.
+3. You see **Goal deleted.**
+
+**Errors:** Invalid goal ID or goal not found.
+
+---
+
+## Delete Activity
+
+Removes one activity. The goal and other activities stay.
+
+### Steps
+
+1. Enter `9`.
+2. Enter the **activity ID** to delete.
+3. You see **Activity deleted.**
+
+**Errors:** Invalid activity ID or activity not found.
 
 ---
 
 ## View Skills
 
-This feature displays all skills, goals, and activities. Each goal shows a status: **NotStarted**, **InProgress**, or **Completed**. (Note: Status changes to InProgress when you add an activity to a goal.)
+Shows all skills, with nested goals and activities. Each goal shows **NotStarted**, **InProgress**, or **Completed**.
 
 ### Steps
 
-1. Enter `4`
-2. The system will display the list of entered skills.
+1. Enter `10`.
+2. Review the list.
+3. Press **Enter** to return to the main menu.
+
+Example layout:
 
 ```
 Skill: Cooking (ID: 1)
 
   Goal: Learn to cook pasta (ID: 3, Status: InProgress)
 
-    Activity: Watched pasta tutorial (03/18/2026 01:54)
+    Activity: Watched pasta tutorial (3/18/2026 1:54 PM)
 ```
-
-3. Press Enter to return to the main menu
 
 ---
 
 ## Data Storage and Backup
 
-Your data is stored in three JSON files in a `data` folder in the same directory where you run the application:
+Data is stored in three JSON files under a `data` folder next to where you run the app:
 
 - `data/skills.json`
 - `data/goals.json`
 - `data/activities.json`
 
-To back up your data, copy the `data` folder to a safe location. To restore, place the `data` folder back in the same directory as the application before running the app.
+To **back up**, copy the `data` folder. To **restore**, put `data` back before starting the app.
 
 ---
 
 ## Exiting the Application
 
-To exit the program:
+1. Enter `11`.
 
-1. Enter `5`
-
-The application will exit.
+The application closes.
