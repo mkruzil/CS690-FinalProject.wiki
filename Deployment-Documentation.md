@@ -1,52 +1,64 @@
 ## Overview
 
-The Skill Tracker application is a console-based .NET application that allows users to manage skills, goals, and activities. This guide explains how to build and publish a release. You should have the source code already (see the Development documentation for cloning the repository).
+Skill Tracker is a console .NET 8 application. This page describes how to publish a release and to download and run it.
 
 ---
 
-## Requirements
+## Requirements (for building a release)
 
-- .NET 8 SDK (for building and publishing)
+- .NET 8 SDK
 
-Verify installation with:
+Check:
 
-```bash
+```
 dotnet --version
 ```
 
 ---
 
-## Creating a Release
+## Creating a release
 
-To build and publish a release for distribution:
-
-1. Navigate to the project: `cd CS690-FinalProject/SkillTracker`
-2. Tag the release: `git tag v1.0.0`
-3. Push the tag: `git push origin v1.0.0`
-4. Build: `dotnet build`
-5. Publish: `dotnet publish -c Release -o publish`
-6. Create zip: `zip -r SkillTracker-v1.0.zip publish/`
-7. Upload the zip to the [GitHub release](https://github.com/mkruzil/CS690-FinalProject/releases)
+1. Clone or open the repo and go to the project folder:
+   ```
+   cd CS690-FinalProject/SkillTracker
+   ```
+2. Tag the release, for example:
+   ```
+   git tag v2.0.0
+   git push origin v2.0.0
+   ```
+3. Build:
+   ```
+   dotnet build -c Release
+   ```
+4. Publish a folder you can zip and ship:
+   ```
+   dotnet publish -c Release -o publish
+   ```
+5. Zip the output (example):
+   ```
+   zip -r SkillTracker-v2.0.0.zip publish/
+   ```
+6. Upload the zip to [GitHub Releases](https://github.com/mkruzil/CS690-FinalProject/releases) and describe what changed.
 
 ---
 
-## Downloading a Release
+## Downloading and running a release
 
-To download and run a release:
+1. Download the latest zip from [GitHub Releases](https://github.com/mkruzil/CS690-FinalProject/releases).
+2. Extract it (for example `SkillTracker-v2.0.0.zip`).
+3. Open a terminal and `cd` into the extracted `publish` folder (the folder that contains `SkillTracker.dll`).
+4. Run:
+   ```
+   dotnet SkillTracker.dll
+   ```
 
-1. Download the latest release from [GitHub Releases](https://github.com/mkruzil/CS690-FinalProject/releases).
-2. Extract the zip file (e.g., `SkillTracker-v1.0.zip`).
-3. Open a terminal window and navigate to the extracted `publish` folder.
-4. Run the application:
-
-```bash
-dotnet SkillTracker.dll
-```
+The Skill Tracker menu appears. Data is stored in a `data` folder in the same directory as the DLL.
 
 ---
 
 ## Troubleshooting
 
-| Issue | Solution |
-|-------|----------|
-| `dotnet: command not found` | Install the .NET 8 SDK from [https://dotnet.microsoft.com/download](https://dotnet.microsoft.com/download) |
+| Issue | What to try |
+| --- | --- |
+| `dotnet: command not found` | Install .NET 8 from [https://dotnet.microsoft.com/download](https://dotnet.microsoft.com/download). |
