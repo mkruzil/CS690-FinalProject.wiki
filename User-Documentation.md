@@ -7,7 +7,7 @@ The Skill Tracker application helps you track learning progress. You can define 
 ## Starting the Application
 
 1. Download the latest release from [GitHub Releases](https://github.com/mkruzil/CS690-FinalProject/releases).
-2. Extract the zip file (for example, `SkillTracker-v2.0.0.zip`).
+2. Extract the zip file (for example, `SkillTracker-v3.0.0.zip`).
 3. Open a terminal window and navigate to the extracted `publish` folder (the folder that contains `SkillTracker.dll`).
 4. Run the application:
 
