@@ -1,28 +1,29 @@
 ## Overview
 
-The Skill Tracker application is a **C# console-based application built using .NET.** It allows users to manage skills, define goals for each skill, and record activities toward achieving their goals. Data is stored locally using JSON files to provide data storage between application executions.
+Skill Tracker is a **C# console application** on **.NET 8**. Users manage skills, goals, and activities through a text menu. Data persists between runs in **JSON** files under a `data` folder.
 
 ---
 
 ## Development Environment
 
 - **Language:** C#
-- **Framework:** .NET 8
-- **IDE:** Visual Studio Code
+- **Framework:** .NET 8 (`SkillTracker.csproj` targets `net8.0`)
+- **IDE:** Visual Studio Code (typical; any editor works)
 
 ---
 
 ## Architecture
 
-- **User interface:** Console menu
-- **Application Logic:** Handles skill, goal, and activity operations
-- **Data Storage:** JSON text files
+- **User interface:** Console menu loop (`ConsoleUI`)
+- **Application logic:** Add/update/delete flows and views for skills, goals, and activities
+- **Persistence:** JSON text files via `FileSaver`
+- **Shared console and domain helpers:** `Helpers` centralizes repeated patterns (pauses, ID prompts, formatted lists, IDs, parsing, counts, progress math) so `ConsoleUI` stays focused on each flow
 
 ---
 
 ## Data Storage
 
-The application stores data in the following JSON files:
+Files (relative to the working directory when you run the app):
 
 ```
 data/skills.json
@@ -30,7 +31,7 @@ data/goals.json
 data/activities.json
 ```
 
-The `FileSaver` class manages reading and writing to these files.
+The `FileSaver` class loads and saves lists of domain objects using `System.Text.Json`.
 
 ---
 
@@ -39,14 +40,14 @@ The `FileSaver` class manages reading and writing to these files.
 ```
 CS690-FinalProject/
 ├── SkillTracker/
-│   ├── Program.cs         Entry point; starts ConsoleUI
-│   ├── ConsoleUI.cs       Menus, prompts, validation, CRUD flows
-│   ├── Domain.cs          Skill, Goal, Activity, ProgressStatus
-│   ├── FileSaver.cs       JSON load/save
-│   ├── Helpers.cs         TrimText, TryParseInt, GetNext*Id helpers
+│   ├── Program.cs           Entry point; starts ConsoleUI
+│   ├── ConsoleUI.cs         Menu loop; CRUD and views (uses Helpers for shared prompts/output)
+│   ├── Domain.cs            Skill, Goal, Activity, ProgressStatus
+│   ├── FileSaver.cs         JSON load/save helpers
+│   ├── Helpers.cs           Console helpers (pause, prompts, list output) plus IDs, parsing, counts, progress
 │   └── SkillTracker.csproj
-├── SkillTracker.Tests/    xUnit tests (see below)
-└── docs/wiki/             Wiki source copies (optional)
+├── SkillTracker.Tests/      xUnit test project (optional local checks)
+└── docs/wiki/               Wiki copy for User / Development / Deployment docs
 ```
 
 ---
@@ -56,30 +57,37 @@ CS690-FinalProject/
 | Class | Responsibility |
 | --- | --- |
 | `Program` | Entry point; creates `ConsoleUI` and calls `Show()` |
-| `ConsoleUI` | All console I/O, menu loop, add/update/delete/view flows |
-| `FileSaver` | Generic `LoadData<T>` / `SaveData<T>` for JSON files |
-| `Helpers` | `TrimText`, `TryParseInt`, `GetNextSkillId`, `GetNextGoalId`, `GetNextActivityId` |
+| `ConsoleUI` | All console I/O, menu, CRUD for skills/goals/activities, view progress, list/details; delegates repeated input/output to `Helpers` |
+| `FileSaver` | Generic `LoadData` / `SaveData` for JSON files |
+| `Helpers` | **Console:** `Pause` (optional message), `PromptForSkill` / `PromptForGoal` / `PromptForActivity`, `WriteSkills` / `WriteGoals` / `WriteActivities`. **Data/math:** `TrimText`, `ParseIntOrNull`, `GetNextSkillId`, `GetNextGoalId`, `GetNextActivityId`, `CountGoalsForSkill`, `CountCompletedGoalsForSkill`, `CountActivitiesForGoal`, `CalculateProgressPercent` |
 | `Skill` | `Id`, `Name` |
-| `Goal` | `Id`, `SkillId`, `Title`, `Status` |
+| `Goal` | `Id`, `SkillId`, `Title`, `Status` (`ProgressStatus`) |
 | `Activity` | `Id`, `GoalId`, `Title`, `Date` |
+
+---
+
+## Domain Model Notes
+
+- **Progress** is tracked at the **goal** level (`NotStarted`, `InProgress`, `Completed`).
+- **Activities** are log entries; adding an activity can move a goal from `NotStarted` to `InProgress`.
 
 ---
 
 ## Dependencies
 
-- **System.Text.Json** (built-in) for serialization
+- **System.Text.Json** (included with the .NET SDK) for serialization.
 
-Test project additionally references:
+**Test project** (`SkillTracker.Tests`) additionally references:
 
-- **xunit**, **xunit.runner.visualstudio**, **Microsoft.NET.Test.Sdk**
+- `Microsoft.NET.Test.Sdk`
+- `xunit`
+- `xunit.runner.visualstudio`
 
 ---
 
 ## Unit Tests
 
-The `SkillTracker.Tests` project contains automated tests.
-
-From the repository root:
+The `SkillTracker.Tests` project contains xUnit tests. Run from the repository root:
 
 ```
 dotnet test SkillTracker.Tests/SkillTracker.Tests.csproj
@@ -95,20 +103,21 @@ Clone the repository:
 git clone https://github.com/mkruzil/CS690-FinalProject.git
 ```
 
-Navigate to the application directory:
+Run the app from the `SkillTracker` folder:
 
 ```
 cd CS690-FinalProject/SkillTracker
-```
-
-Run the app:
-
-```
 dotnet run
 ```
 
-Build only:
+Build:
 
 ```
 dotnet build
+```
+
+Release build:
+
+```
+dotnet build -c Release
 ```
