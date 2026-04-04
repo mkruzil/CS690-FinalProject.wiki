@@ -29,8 +29,8 @@ cd CS690-FinalProject/SkillTracker
 2. (Optional) Tag the release in git, for example:
 
 ```
-git tag v2.0.0
-git push origin v2.0.0
+git tag v3.0.0
+git push origin v3.0.0
 ```
 
 3. Build and publish a folder you can zip and ship:
@@ -44,7 +44,7 @@ dotnet publish -c Release -o publish
 
 ```
 cd ..
-zip -r SkillTracker-v2.0.0.zip SkillTracker/publish/
+zip -r SkillTracker-v3.0.0.zip SkillTracker/publish/
 ```
 
 5. Upload the zip to [GitHub Releases](https://github.com/mkruzil/CS690-FinalProject/releases) and describe what changed.
@@ -56,7 +56,7 @@ The published folder contains `SkillTracker.dll` and everything needed to run wi
 ## Downloading and running a release (end users)
 
 1. Download the latest zip from [GitHub Releases](https://github.com/mkruzil/CS690-FinalProject/releases).
-2. Extract it (for example `SkillTracker-v2.0.0.zip`).
+2. Extract it (for example `SkillTracker-v3.0.0.zip`).
 3. Open a terminal and `cd` into the extracted **`publish`** folder (the folder that contains **`SkillTracker.dll`**).
 4. Run:
 
